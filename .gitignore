@@ -1,0 +1,2 @@
+# Ignore large training dataset that exceeds GitHub file size limits
+/data/training.1600000.processed.noemoticon.csv
